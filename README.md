@@ -16,3 +16,4 @@
     1. added `tailwindcss(),` to vite config
     1. imported tailwind in index.css
 1. Created BasicForm component and added to App component
+1. Added tailwindcss classes to HTML
