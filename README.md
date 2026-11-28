@@ -35,6 +35,16 @@
     ```
 
 ### React Hook Form
+```bash
+npm install react-hook-form
+```
+
+```js
+  const {register} = useForm()
+
+  <input {...register("email")} />
+```
+
 ### React Hook Form w/Zog
 ---
 ## Commit History
@@ -53,3 +63,6 @@
 1. Linked from value to state
 1. Stop form submission to prevent screen refresh
 1. Handled reset functionality
+1. Create basic version of React Hook Form
+1. Set up two-way binding using {register}
+1. Set up handleSubmit w/console.log --> ERROR

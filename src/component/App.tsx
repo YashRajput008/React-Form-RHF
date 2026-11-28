@@ -1,13 +1,12 @@
-import './App.css'
-import { BasicForm } from './BasicForm'
+import "./App.css";
+import { ReactHookForm } from "./ReactHookForm";
 
 function App() {
-
   return (
     <>
-      <BasicForm/>
+      <ReactHookForm/>
     </>
-  )
+  );
 }
 
-export default App
+export default App;
